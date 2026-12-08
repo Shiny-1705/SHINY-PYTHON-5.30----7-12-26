@@ -1,0 +1,119 @@
+#Data type-->type
+'''a=10
+print(type(a))
+b=1.5
+print(type(b))
+c=10+4j
+print(type(c))
+d="sdfgh"
+print(type(d))
+'''
+
+#static
+'''a=10
+b=40
+print(a+b)
+
+#User-input
+x=int(input("Enter a:"))
+y=float(input("Enter b:"))
+print(x+y)
+print(y)'''
+
+#operators
+#arithmetic Operator
+'''a=int(input("Enter a:"))
+b=int(input("Enter b:"))
+print("Add:",a+b)
+print("Sub:",a-b)
+print("Mul:",a*b)
+print("Div:",a/b)
+print("Modulas:",a%b)
+print("Exponential:",a**b)
+print("Floor Division:",a//b)'''
+
+#Find the last digit of the number
+'''a=1234
+print("Last value:",a%10)
+print("Last 2 values:",a%100)
+print("Last 3 digits:",a%1000)
+
+#Find the remove digit 
+a=1234
+print("Last 1 value:",a//10)
+print("Last 2 values:",a//100)
+print("Last 3 digits:",a//1000)'''
+
+#Conditional/Relational/Comparison operator
+'''a=int(input("Enter a:"))
+b=int(input("Enter b:"))
+print(a==b)
+print(a!=b)
+print(a>b)
+print(a>=b)
+print(a<b)
+print(a<=b)
+'''
+
+#Logical operator-->and,or,not
+'''u=str(input("Enter username:"))
+p=int(input("Enter password:"))
+print(u=="Yoga" and p==1234)
+print(u=="Yoga" or p==1234)
+print(not(u=="Yoga"))'''
+
+#Assignment operator->+=,-=,*=,/=
+'''i=10
+i+=4   #i=i+4=10+4=14
+i-=3   #i=14-3=11
+i*=5   #i=11*5=55
+i/=3   #i=55/3=18.333333333
+print(i)
+'''
+
+#Speacial Operator
+#Membership operator-->in,not in
+'''Python=["Yoga","Shanmathi","Parokshie"]
+print("Yoga" in Python)
+print("Vignesh" in Python)
+print("Vignesh" not in Python)'''
+
+#Identify operator-->is,is not
+'''x=[3,7]
+y=x
+z=[3,7]
+print(x is y)
+print(x is z)
+print(x is not z)'''
+
+#Bitwise
+a=5
+b=4
+print(a&b)
+print(a|b)
+print(a^b)
+print(~a)
+print(~b)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
