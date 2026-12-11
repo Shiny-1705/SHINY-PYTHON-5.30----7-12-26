@@ -1,0 +1,61 @@
+### Python – If-Else Practical Questions
+
+Teach students these questions from simple to logical level.
+
+### 1\. Basic If-Else Questions
+
+* Write a program to check whether a number is positive or negative.
+
+* Check whether a number is odd or even.
+
+* Check whether a person is eligible to vote (age 18 or above).
+
+* Check whether a number is zero or non-zero.
+
+* Check whether a student passed or failed (pass mark 35).
+
+* Check whether a number is divisible by 5.
+
+* Check whether a person is eligible for a driving licence.
+
+### 2\. If-Elif-Else Questions
+
+* Find the biggest of two numbers.
+
+* Find the biggest among three numbers.
+
+* Check whether a number is positive, negative or zero.
+
+* Display grades based on marks:
+
+* 90–100: A Grade
+
+* 75–89: B Grade
+
+* 50–74: C Grade
+
+* Below 50: Fail
+
+* Check whether a given character is a vowel or consonant.
+
+* Check whether a year is a leap year.
+
+* Display the day of the week based on a number (1–7).
+
+* Check whether a triangle is equilateral, isosceles or scalene.
+
+### 3\. Logical If-Else Questions
+
+* Check whether a number is divisible by both 3 and 5.
+
+* Check whether a number is between 10 and 50.
+
+* Check whether a person is eligible for a job (age 18–35 and qualification is degree).
+
+* Check whether a student passed both Mathematics and Science (35 marks or above in both).
+
+* Check whether a number is a two-digit number.
+
+* Check whether a given character is an uppercase or lowercase alphabet.
+
+* Check whether a person is eligible for a discount (purchase above ₹5,000 or membership available).
