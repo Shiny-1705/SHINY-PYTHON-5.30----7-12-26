@@ -1,0 +1,57 @@
+#elif
+'''a=str(input("Enter the color:"))
+if a=="Red":
+    print("Stop")
+elif a=="Yellow":
+    print("Get ready")
+elif a=="Green":
+    print("Go!!")
+else:
+    print("Check the color")
+'''
+#Nested if-else
+'''d=str(input("Enter the dress:"))
+p=int(input("Enter the price:"))
+if d=="tshirt" or d=="shirt":
+    print("Items found")
+    if p<=1000:
+        print("Okkk")
+        
+    else:
+        print("Check the amt")
+else:
+    print("Dress not found")'''
+
+#for loop
+#increment
+'''for i in range(1,5,1):
+    print(i)
+
+#withou step value
+for i in range(1,5):
+    print(i)'''
+
+#With stop value
+'''for i in range(5):
+    print(i)'''
+
+#Step value-2
+'''for i in range(1,6,2):
+    print(i)'''
+
+#tables
+'''n=int(input("Enter no:"))
+for i in range(1,6):
+    print(i,'x',n,'=',i*n)'''
+
+#exponent
+'''for i in range(1,5):
+    print(i**2)'''
+
+#Decrement
+for i in range(5,0,-1):
+    print(i)
+
+#Step value 2
+for i in range(5,0,-2):
+    print(i)
