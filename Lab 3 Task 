@@ -1,0 +1,71 @@
+Part 1: If-Elif-Else
+
+* Check whether a number is positive, negative or zero.
+
+* Check whether a number is even or odd.
+
+* Find the largest of two numbers.
+
+* Display a grade based on marks.
+
+* Display the day based on a number (1–7).
+
+* Check whether a person is a child, adult or senior citizen.
+
+* Create a simple calculator using `if-elif-else`.
+
+* Check whether a number is divisible by 5 or 10.
+
+### Part 2: Nested If-Else
+
+* Check whether a person is eligible to vote. If eligible, check whether they are above 60.
+
+* Check username and password.
+
+* Check whether a number is positive and even.
+
+* Check whether a student passed. If passed, check whether they scored above 80.
+
+* Check whether a person is eligible for a driving licence.
+
+* Check whether two numbers are equal. If not, display the largest.
+
+* Check ATM PIN. If correct, check the account balance.
+
+* Check whether a person is eligible for a job based on age and qualification.
+
+### Part 3: For Loop – Increment
+
+* Print numbers from 1 to 10.
+
+* Print even numbers from 1 to 20.
+
+* Print odd numbers from 1 to 20.
+
+* Print numbers from 5 to 50 with an increment of 5.
+
+* Print the multiplication table of 2.
+
+* Find the sum of numbers from 1 to 10.
+
+* Print the square of numbers from 1 to 10.
+
+* Print the word "Python" 5 times.
+
+### Part 4: For Loop – Decrement
+
+* Print numbers from 10 to 1.
+
+* Print even numbers from 20 to 2 in reverse order.
+
+* Print odd numbers from 19 to 1 in reverse order.
+
+* Print numbers from 50 to 10 with a decrement of 10.
+
+* Print the multiplication table of 5 in reverse order.
+
+* Print a countdown from 10 to 0.
+
+* Print numbers from 100 to 50 with a decrement of 5.
+
+* Print the word "Welcome" 5 times using a loop.
